@@ -107,16 +107,8 @@ export default function Home() {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-[#0D1F3C]/95 backdrop-blur-md border-b border-white/10 shadow-lg shadow-black/20">
         <div className="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <Image
-              src="/logo.png"
-              alt="US Capital Network Logo"
-              width={52}
-              height={52}
-              className="object-contain"
-            />
             <div className="leading-tight">
-              <div className="text-white font-black text-lg tracking-tight">US CAPITAL</div>
-              <div className="text-[#C8102E] text-[11px] font-bold uppercase tracking-[0.25em]">NETWORK</div>
+              <div className="text-white font-black text-lg tracking-tight">The Kaye <span className="text-[#C8102E]">Network</span></div>
             </div>
           </div>
 
@@ -580,7 +572,6 @@ export default function Home() {
           style={{ backgroundImage: "radial-gradient(circle, #fff 1px, transparent 1px)", backgroundSize: "36px 36px" }}
         />
         <div className="relative max-w-4xl mx-auto text-center">
-          <Image src="/logo.png" alt="US Capital Network" width={64} height={64} className="object-contain mx-auto mb-6 opacity-90" />
           <h2 className="text-3xl sm:text-4xl font-black text-white mb-4">Still have questions?</h2>
           <p className="text-white/50 mb-8 max-w-lg mx-auto">
             Scroll back to the top to submit your loan quote request, or reach out to us directly.
@@ -623,10 +614,9 @@ export default function Home() {
       <footer className="bg-black py-10 px-6 border-t border-white/5">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 text-sm">
           <div className="flex items-center gap-3">
-            <Image src="/logo.png" alt="US Capital Network Logo" width={40} height={40} className="object-contain opacity-90" />
             <div>
               <div className="text-white font-black text-base tracking-tight">
-                US CAPITAL <span className="text-[#C8102E]">NETWORK</span>
+                The Kaye <span className="text-[#C8102E]">Network</span>
               </div>
               <div className="text-gray-600 text-xs">Real Estate Investment Financing</div>
             </div>
@@ -640,7 +630,7 @@ export default function Home() {
               <a href="mailto:ekaye@uscapnet.com" className="hover:text-white transition-colors">ekaye@uscapnet.com</a>
             </div>
             <p className="text-gray-700">
-              © {new Date().getFullYear()} US Capital Network. All rights reserved.<br />
+              © {new Date().getFullYear()} The Kaye Network. All rights reserved.<br />
               This is not an offer to lend. All loans subject to credit approval and property eligibility.
             </p>
           </div>
